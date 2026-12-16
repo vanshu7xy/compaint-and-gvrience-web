@@ -1,0 +1,8 @@
+{
+  "name": "Complaint & Grievance Management System",
+  "description": "Enterprise Complaint & Grievance Management System with Core PHP, MySQL (XAMPP), Bootstrap 5, Chart.js, and interactive live portal preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
